@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-zinc-950 text-white">
+
+   
+    <nav class="w-full bg-zinc-900 border-b border-zinc-800 px-8 py-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold text-blue-500 tracking-wide">
+            NotesMaker
+        </h1>
+
+        <a href="/" 
+           class="text-sm bg-zinc-800 px-4 py-2 rounded-lg hover:bg-zinc-700 transition">
+            ← Back
+        </a>
+    </nav>
+
+
+    <div class="max-w-4xl mx-auto px-6 py-12">
+
+  
+        <div class="bg-zinc-900 border border-zinc-800 rounded-3xl shadow-2xl p-10 backdrop-blur-lg">
+
+            <h2 class="text-4xl font-extrabold mb-6 text-blue-400 capitalize">
+                <%= filename.replace('.txt', '').replaceAll('_',' ') %>
+            </h2>
+
+        
+            <div class="h-px bg-zinc-800 mb-8"></div>
+
+            <div class="bg-zinc-800 p-6 rounded-2xl shadow-inner">
+                <p class="text-zinc-200 leading-relaxed whitespace-pre-wrap text-lg">
+                    <%= filedata %>
+                </p>
+            </div>
+
+     >
+            <div class="flex justify-end gap-4 mt-8">
+
+                <button class="px-5 py-2 rounded-xl bg-yellow-500 hover:bg-yellow-600 text-black font-medium transition">
+                    Edit
+                </button>
+
+                <button class="px-5 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-medium transition">
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
